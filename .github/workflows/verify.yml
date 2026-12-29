@@ -1,0 +1,21 @@
+name: Verify portfolio
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@26b0ec14cb23fa6904739307f278c14f94c95bf1 # v5
+        with:
+          dotnet-version: 8.0.x
+      - run: dotnet restore --configfile NuGet.Config
+      - run: dotnet build -c Release --no-restore
+      - run: dotnet run -c Release --no-build -- --test
+      - run: python3 results/analyze.py
+      - run: git diff --exit-code -- results
+      - run: python3 tools/check.py

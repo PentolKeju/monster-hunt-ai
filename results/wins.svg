@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 338" role="img">
+<title>How often did Vorgath win?</title><rect width="100%" height="100%" rx="12" fill="#0d1b25"/>
+<g fill="#ebf2ef" font-family="Arial,sans-serif" font-size="16">
+<text x="26" y="36" font-size="22" font-weight="bold">How often did Vorgath win?</text>
+<text x="26" y="62" fill="#b2c6ce" font-size="14">20 matched seeds per row   /   0 to 100%   /   timeouts remain in the denominator</text>
+<text x="26" y="103">D / fresh</text>
+<rect x="140" y="86" width="520" height="20" rx="3" fill="#263e49"/>
+<rect x="140" y="86" width="208.00" height="20" rx="3" fill="#56c7b0"/>
+<text x="676" y="102">40%</text>
+<text x="26" y="147">Mode A</text>
+<rect x="140" y="130" width="520" height="20" rx="3" fill="#263e49"/>
+<rect x="140" y="130" width="286.00" height="20" rx="3" fill="#56c7b0"/>
+<text x="676" y="146">55%</text>
+<text x="26" y="191">Mode B</text>
+<rect x="140" y="174" width="520" height="20" rx="3" fill="#263e49"/>
+<rect x="140" y="174" width="182.00" height="20" rx="3" fill="#56c7b0"/>
+<text x="676" y="190">35%</text>
+<text x="26" y="235">Mode C</text>
+<rect x="140" y="218" width="520" height="20" rx="3" fill="#263e49"/>
+<rect x="140" y="218" width="286.00" height="20" rx="3" fill="#56c7b0"/>
+<text x="676" y="234">55%</text>
+<text x="26" y="279">D / R30</text>
+<rect x="140" y="262" width="520" height="20" rx="3" fill="#263e49"/>
+<rect x="140" y="262" width="130.00" height="20" rx="3" fill="#eabd72"/>
+<text x="676" y="278">25%</text>
+</g></svg>

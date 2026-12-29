@@ -1,0 +1,42 @@
+{
+  "study": "Refined01",
+  "player": "RefinedStudy01",
+  "level": 5,
+  "step_ms": 25,
+  "timeout_seconds": 480,
+  "training": [
+    12001,
+    12050
+  ],
+  "validation": [
+    13001,
+    13005
+  ],
+  "final": [
+    14001,
+    14020
+  ],
+  "frozen": [
+    "validation",
+    "final"
+  ],
+  "selected": 30,
+  "validation_rounds": [
+    0,
+    5,
+    10,
+    20,
+    30,
+    50
+  ],
+  "boss_hp": 3500,
+  "damage_scale": 1,
+  "skills": 11,
+  "crystals": 4,
+  "guardians": 4,
+  "party": [
+    "Bastion",
+    "Shade",
+    "Windrunner"
+  ]
+}
