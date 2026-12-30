@@ -1,20 +1,20 @@
 # An encounter, from perception to a hit
 
-The shipping scene selects the Hunt path through HuntRules and HuntFlow. Class names below point into Assets/TacticalForest/Runtime in the development workspace. Older combat states coexist there. Following only the legacy UtilityAI or PhaseTransitionState would give a different description of the game.
+The player and the simulation enter the same encounter through different routes. Both use `HuntRules` and `HuntFlow`. The diagram follows the active gameplay code in the private Unity project. The public [C# decision lab](../samples/README.md) isolates scoring and prediction for a smaller, runnable example.
 
 ```mermaid
-flowchart LR
-  Menu[MainMenu] --> Rules[HuntRules]
-  Series[TrialSeries] --> Rules
-  Rules --> World[WorldHunt]
-  World --> Boss[VorgathBoss]
-  World --> Brain[AllyBrain per companion]
-  Brain --> Motor[Hero actions and navigation]
-  Boss --> Cast[GuardianCombat]
-  Cast --> Health[Health and objectives]
+flowchart TD
+  Menu["Main menu"] --> Rules["HuntRules"]
+  Series["Trial series"] --> Rules
+  Rules --> World["WorldHunt"]
+  World --> Boss["VorgathBoss"]
+  World --> Brain["AllyBrain per companion"]
+  Brain --> Motor["Actions and navigation"]
+  Boss --> Cast["GuardianCombat"]
+  Cast --> Health["Health and objectives"]
   Motor --> Health
-  Health --> Desk[BattleDesk]
-  Desk --> Results[Summary and analysis]
+  Health --> Desk["BattleDesk"]
+  Desk --> Results["Summary and analysis"]
 ```
 
 ## Who can act?
@@ -67,7 +67,7 @@ VorgathTactics considers travel cost, pressure, healing and alternative position
 | World Tree Resonance | Requires P3, no shield, range under 26 m and a viable safe pattern. |
 
 ```mermaid
-flowchart LR
+flowchart TD
   Feasible[Same valid candidates] --> U[Base score]
   U --> T[Fatigue, motion, combo, Rage and Enrage]
   T --> Norm[Divide by highest utility]

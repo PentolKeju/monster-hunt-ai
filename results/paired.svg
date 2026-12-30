@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="970" height="232" viewBox="0 0 970 232" role="img" aria-labelledby="title desc">
+<title id="title">Vorgath vs. the hunters, by starting seed</title>
+<desc id="desc">Each column pairs two battles with the same seed, from 14001 to 14020. Gold diamonds mark boss wins, blue circles mark hunter wins and a dash marks a timeout.</desc>
+<rect width="970" height="232" rx="16" fill="#0a1d28"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#f1f7f6" font-size="20">
+<text x="28" y="40" font-weight="bold">Match outcomes</text>
+<g transform="translate(520 33)"><path d="M0-12L12 0L0 12L-12 0Z" fill="#ffd180"/></g>
+<text x="540" y="40">Boss win</text>
+<g transform="translate(670 33)"><circle r="9" fill="#69bbdf"/></g>
+<text x="690" y="40">Hunter win</text>
+<g transform="translate(835 33)"><path d="M-8 0H8" stroke="#dde4ec" stroke-width="4"/></g>
+<text x="855" y="40">Timeout</text>
+<path d="M28 61H942" stroke="#34515b"/>
+<text x="943" y="92" fill="#b6cdd4" text-anchor="end" font-size="17">Boss wins</text>
+<rect x="195" y="106" width="30" height="101" rx="6" fill="#13313e"/>
+<text x="210" y="92" fill="#b6cdd4" text-anchor="middle" font-size="16">01</text>
+<rect x="228" y="106" width="30" height="101" rx="6" fill="#13313e"/>
+<text x="243" y="92" fill="#b6cdd4" text-anchor="middle" font-size="16">02</text>
+<rect x="261" y="106" width="30" height="101" rx="6" fill="#13313e"/>
+<text x="276" y="92" fill="#b6cdd4" text-anchor="middle" font-size="16">03</text>
+<rect x="294" y="106" width="30" height="101" rx="6" fill="#13313e"/>
+<text x="309" y="92" fill="#b6cdd4" text-anchor="middle" font-size="16">04</text>
+<rect x="327" y="106" width="30" height="101" rx="6" fill="#13313e"/>
+<text x="342" y="92" fill="#b6cdd4" text-anchor="middle" font-size="16">05</text>
+<rect x="360" y="106" width="30" height="101" rx="6" fill="#13313e"/>
+<text x="375" y="92" fill="#b6cdd4" text-anchor="middle" font-size="16">06</text>
+<rect x="393" y="106" width="30" height="101" rx="6" fill="#13313e"/>
+<text x="408" y="92" fill="#b6cdd4" text-anchor="middle" font-size="16">07</text>
+<rect x="426" y="106" width="30" height="101" rx="6" fill="#13313e"/>
+<text x="441" y="92" fill="#b6cdd4" text-anchor="middle" font-size="16">08</text>
+<rect x="459" y="106" width="30" height="101" rx="6" fill="#13313e"/>
+<text x="474" y="92" fill="#b6cdd4" text-anchor="middle" font-size="16">09</text>
+<rect x="492" y="106" width="30" height="101" rx="6" fill="#13313e"/>
+<text x="507" y="92" fill="#b6cdd4" text-anchor="middle" font-size="16">10</text>
+<rect x="525" y="106" width="30" height="101" rx="6" fill="#13313e"/>
+<text x="540" y="92" fill="#b6cdd4" text-anchor="middle" font-size="16">11</text>
+<rect x="558" y="106" width="30" height="101" rx="6" fill="#13313e"/>
+<text x="573" y="92" fill="#b6cdd4" text-anchor="middle" font-size="16">12</text>
+<rect x="591" y="106" width="30" height="101" rx="6" fill="#13313e"/>
+<text x="606" y="92" fill="#b6cdd4" text-anchor="middle" font-size="16">13</text>
+<rect x="624" y="106" width="30" height="101" rx="6" fill="#13313e"/>
+<text x="639" y="92" fill="#b6cdd4" text-anchor="middle" font-size="16">14</text>
+<rect x="657" y="106" width="30" height="101" rx="6" fill="#13313e"/>
+<text x="672" y="92" fill="#b6cdd4" text-anchor="middle" font-size="16">15</text>
+<rect x="690" y="106" width="30" height="101" rx="6" fill="#13313e"/>
+<text x="705" y="92" fill="#b6cdd4" text-anchor="middle" font-size="16">16</text>
+<rect x="723" y="106" width="30" height="101" rx="6" fill="#13313e"/>
+<text x="738" y="92" fill="#b6cdd4" text-anchor="middle" font-size="16">17</text>
+<rect x="756" y="106" width="30" height="101" rx="6" fill="#13313e"/>
+<text x="771" y="92" fill="#b6cdd4" text-anchor="middle" font-size="16">18</text>
+<rect x="789" y="106" width="30" height="101" rx="6" fill="#13313e"/>
+<text x="804" y="92" fill="#b6cdd4" text-anchor="middle" font-size="16">19</text>
+<rect x="822" y="106" width="30" height="101" rx="6" fill="#13313e"/>
+<text x="837" y="92" fill="#b6cdd4" text-anchor="middle" font-size="16">20</text>
+<text x="28" y="92" font-size="17" fill="#b6cdd4">Seed 140xx</text>
+<text x="28" y="139">Empty memory</text>
+<g transform="translate(210 132)"><path d="M0-12L12 0L0 12L-12 0Z" fill="#ffd180"/></g>
+<g transform="translate(243 132)"><path d="M0-12L12 0L0 12L-12 0Z" fill="#ffd180"/></g>
+<g transform="translate(276 132)"><circle r="9" fill="#69bbdf"/></g>
+<g transform="translate(309 132)"><circle r="9" fill="#69bbdf"/></g>
+<g transform="translate(342 132)"><circle r="9" fill="#69bbdf"/></g>
+<g transform="translate(375 132)"><circle r="9" fill="#69bbdf"/></g>
+<g transform="translate(408 132)"><path d="M0-12L12 0L0 12L-12 0Z" fill="#ffd180"/></g>
+<g transform="translate(441 132)"><circle r="9" fill="#69bbdf"/></g>
+<g transform="translate(474 132)"><circle r="9" fill="#69bbdf"/></g>
+<g transform="translate(507 132)"><path d="M0-12L12 0L0 12L-12 0Z" fill="#ffd180"/></g>
+<g transform="translate(540 132)"><circle r="9" fill="#69bbdf"/></g>
+<g transform="translate(573 132)"><circle r="9" fill="#69bbdf"/></g>
+<g transform="translate(606 132)"><path d="M0-12L12 0L0 12L-12 0Z" fill="#ffd180"/></g>
+<g transform="translate(639 132)"><circle r="9" fill="#69bbdf"/></g>
+<g transform="translate(672 132)"><circle r="9" fill="#69bbdf"/></g>
+<g transform="translate(705 132)"><path d="M0-12L12 0L0 12L-12 0Z" fill="#ffd180"/></g>
+<g transform="translate(738 132)"><path d="M-8 0H8" stroke="#dde4ec" stroke-width="4"/></g>
+<g transform="translate(771 132)"><path d="M0-12L12 0L0 12L-12 0Z" fill="#ffd180"/></g>
+<g transform="translate(804 132)"><path d="M0-12L12 0L0 12L-12 0Z" fill="#ffd180"/></g>
+<g transform="translate(837 132)"><circle r="9" fill="#69bbdf"/></g>
+<text x="943" y="139" font-weight="bold" text-anchor="end">8 / 20</text>
+<text x="28" y="188">Round 30</text>
+<g transform="translate(210 181)"><circle r="9" fill="#69bbdf"/></g>
+<g transform="translate(243 181)"><circle r="9" fill="#69bbdf"/></g>
+<g transform="translate(276 181)"><circle r="9" fill="#69bbdf"/></g>
+<g transform="translate(309 181)"><circle r="9" fill="#69bbdf"/></g>
+<g transform="translate(342 181)"><circle r="9" fill="#69bbdf"/></g>
+<g transform="translate(375 181)"><circle r="9" fill="#69bbdf"/></g>
+<g transform="translate(408 181)"><path d="M0-12L12 0L0 12L-12 0Z" fill="#ffd180"/></g>
+<g transform="translate(441 181)"><circle r="9" fill="#69bbdf"/></g>
+<g transform="translate(474 181)"><path d="M0-12L12 0L0 12L-12 0Z" fill="#ffd180"/></g>
+<g transform="translate(507 181)"><path d="M0-12L12 0L0 12L-12 0Z" fill="#ffd180"/></g>
+<g transform="translate(540 181)"><path d="M0-12L12 0L0 12L-12 0Z" fill="#ffd180"/></g>
+<g transform="translate(573 181)"><circle r="9" fill="#69bbdf"/></g>
+<g transform="translate(606 181)"><circle r="9" fill="#69bbdf"/></g>
+<g transform="translate(639 181)"><path d="M0-12L12 0L0 12L-12 0Z" fill="#ffd180"/></g>
+<g transform="translate(672 181)"><circle r="9" fill="#69bbdf"/></g>
+<g transform="translate(705 181)"><circle r="9" fill="#69bbdf"/></g>
+<g transform="translate(738 181)"><circle r="9" fill="#69bbdf"/></g>
+<g transform="translate(771 181)"><circle r="9" fill="#69bbdf"/></g>
+<g transform="translate(804 181)"><circle r="9" fill="#69bbdf"/></g>
+<g transform="translate(837 181)"><circle r="9" fill="#69bbdf"/></g>
+<text x="943" y="188" font-weight="bold" text-anchor="end">5 / 20</text>
+</g></svg>

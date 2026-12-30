@@ -12,6 +12,20 @@
 | C · A + prediction | 11 / 9 / 0 | 46.35% | 139.02 / 3520.89 | 241.74 | — / 0 |
 | Trained D · A + both | 5 / 15 / 0 | 48.09% | 134.60 / 3490.43 | 231.35 | 79 / 0 |
 
+## What changed on the same seeds?
+
+![Two outcomes per seed for the same policy, first with empty memory and then with the round 30 checkpoint.](paired.svg)
+
+Read each column vertically. At seed 14009 the hunters won against the fresh boss and lost against the trained one. At 14013 the result went the other way.
+
+| Outcome with empty memory | Trained boss won | Hunters won against trained boss |
+| --- | ---: | ---: |
+| Boss win | 2 | 6 |
+| Hunter win | 3 | 8 |
+| Timeout | 0 | 1 |
+
+Vorgath gained three wins and lost six across the paired conditions. The one timeout became a hunter win. The matches can diverge after the first changed decision, so these pairs cannot tell us which individual skill caused a win.
+
 ## Protocol
 
 ```mermaid

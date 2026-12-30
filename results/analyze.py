@@ -77,6 +77,56 @@ def chart(path, title, subtitle, items, metric, end, unit):
     (root / path).write_bytes(('\n'.join(svg) + '\n').encode())
 
 
+def paired_chart():
+    """Align the two frozen D policies by seed, regardless of CSV row order."""
+    start, end = protocol['final']
+    seeds = range(start, end + 1)
+    cases = [('Fresh', 'Empty memory'), ('Trained', f"Round {protocol['selected']}")]
+    outcomes = {group: {int(r['seed']): r['winner'] for r in data if r['group'] == group}
+                for group, _ in cases}
+    width = 310 + 33 * len(seeds)
+    svg = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="232" '
+        f'viewBox="0 0 {width} 232" role="img" aria-labelledby="title desc">',
+        '<title id="title">Vorgath vs. the hunters, by starting seed</title>',
+        f'<desc id="desc">Each column pairs two battles with the same seed, from {start} to {end}. '
+        'Gold diamonds mark boss wins, blue circles mark hunter wins and a dash marks a timeout.</desc>',
+        f'<rect width="{width}" height="232" rx="16" fill="#0a1d28"/>',
+        '<g font-family="Arial,Helvetica,sans-serif" fill="#f1f7f6" font-size="20">',
+        '<text x="28" y="40" font-weight="bold">Match outcomes</text>',
+    ]
+
+    def marker(winner, x, y):
+        shape = {
+            'Boss': '<path d="M0-12L12 0L0 12L-12 0Z" fill="#ffd180"/>',
+            'Hunter': '<circle r="9" fill="#69bbdf"/>',
+            'Timeout': '<path d="M-8 0H8" stroke="#dde4ec" stroke-width="4"/>',
+        }[winner]
+        svg.append(f'<g transform="translate({x} {y})">{shape}</g>')
+
+    for x, winner, label in [(width - 450, 'Boss', 'Boss win'), (width - 300, 'Hunter', 'Hunter win'),
+                             (width - 135, 'Timeout', 'Timeout')]:
+        marker(winner, x, 33)
+        svg.append(f'<text x="{x+20}" y="40">{label}</text>')
+    svg.append(f'<path d="M28 61H{width-28}" stroke="#34515b"/>')
+    svg.append(f'<text x="{width-27}" y="92" fill="#b6cdd4" text-anchor="end" font-size="17">Boss wins</text>')
+    for col, seed in enumerate(seeds):
+        x = 210 + 33 * col
+        svg.append(f'<rect x="{x-15}" y="106" width="30" height="101" rx="6" fill="#13313e"/>')
+        svg.append(f'<text x="{x}" y="92" fill="#b6cdd4" text-anchor="middle" font-size="16">{seed % 100:02}</text>')
+    svg.append(f'<text x="28" y="92" font-size="17" fill="#b6cdd4">Seed {start//100}xx</text>')
+    for row, (group, label) in enumerate(cases):
+        y = 132 + 49 * row
+        wins = sum(value == 'Boss' for value in outcomes[group].values())
+        svg.append(f'<text x="28" y="{y+7}">{label}</text>')
+        for col, seed in enumerate(seeds):
+            marker(outcomes[group][seed], 210 + 33 * col, y)
+        svg.append(f'<text x="{width-27}" y="{y+7}" font-weight="bold" text-anchor="end">{wins} / {len(seeds)}</text>')
+    svg.append('</g></svg>')
+    (root / 'paired.svg').write_bytes(('\n'.join(svg) + '\n').encode())
+
+
+paired_chart()
 chart('wins.svg', 'How often did Vorgath win?', '20 matched seeds per row   /   0 to 100%   /   timeouts remain in the denominator',
       output[-5:], 'win_pct', 100, '%')
 chart('duration.svg', 'Mean encounter duration', 'Seconds of game time   /   0 to 480 s   /   includes timeouts',

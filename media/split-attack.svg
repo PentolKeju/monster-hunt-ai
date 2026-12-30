@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="390" viewBox="0 0 1080 390" role="img" aria-labelledby="title desc">
+  <title id="title">Level 5 split attack on the Life crystal</title>
+  <desc id="desc">A tactical schematic. Bastion draws Vorgath east, Shade approaches Life in the northwest and Windrunner covers Shade. The other three objectives are Guardian, Summoning and Rage. Routes are illustrative.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".3">
+      <stop stop-color="#071520"/><stop offset="1" stop-color="#0b2931"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#ffbd5e" stop-opacity=".31"/><stop offset="1" stop-color="#ffc876" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="31" height="31" patternUnits="userSpaceOnUse">
+      <path d="M0 0H31V31" fill="none" stroke="#83cfc6" stroke-opacity=".13"/>
+    </pattern>
+    <path id="contour" d="M-176-4Q-155-52-116-54T-73-88C-51-128 7-99 29-94C95-80 84-42 124-37S162 4 131 28C106 47 129 86 48 93S-9 68-57 69S-86 55-137 55Q-200 54-176-4Z"/>
+    <g id="hill" fill="none" stroke="#6cd0bb" stroke-width="1.2" opacity=".18">
+      <use xlink:href="#contour"/><use xlink:href="#contour" transform="scale(.88)"/>
+      <use xlink:href="#contour" transform="scale(.76)"/><use xlink:href="#contour" transform="scale(.64)"/>
+      <use xlink:href="#contour" transform="scale(.52)"/><use xlink:href="#contour" transform="scale(.40)"/>
+      <use xlink:href="#contour" transform="scale(.28)"/>
+    </g>
+    <g id="shield" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round">
+      <path d="M0-15L14-10V0Q14 10 0 17Q-14 10-14 0V-10Z"/><path d="M0-8V9M-7-2H7"/>
+    </g>
+    <g id="blade" stroke="currentColor" stroke-linejoin="round" fill="none" stroke-width="3.2">
+      <path d="M-7 2L8-13L16-16L13-7L-2 8ZM-12-1L1 12M-5 5L-15 15"/>
+    </g>
+    <g id="bow" stroke="currentColor" fill="none" stroke-width="3" stroke-linejoin="round">
+      <path d="M-17-13Q10-10 13 17L-17-13M-10 10L12-12M3-12H12V-3"/>
+    </g>
+    <g id="crystal" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round">
+      <path d="M0-21L13-3L0 21L-13-3Z" fill="currentColor" fill-opacity=".25"/>
+      <path d="M0-21V21M-13-3L0 2L13-3" fill="none"/>
+    </g>
+    <g id="token"><circle r="25" fill="#09232c" stroke="currentColor" stroke-width="2.5"/></g>
+    <clipPath id="frame"><rect width="1080" height="390" rx="18"/></clipPath>
+    <clipPath id="map"><rect x="436" width="644" height="390"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)" font-family="Arial,Helvetica,sans-serif" fill="#f2f7f4">
+    <rect width="1080" height="390" fill="url(#night)"/>
+    <g clip-path="url(#map)">
+      <rect x="436" width="644" height="390" fill="url(#grid)"/>
+      <use xlink:href="#hill" transform="translate(466 102) rotate(-49) scale(1.38)"/>
+      <use xlink:href="#hill" transform="translate(830 -50) rotate(-8) scale(1.58)"/>
+      <use xlink:href="#hill" transform="translate(1091 289) rotate(72) scale(1.29)"/>
+      <use xlink:href="#hill" transform="translate(675 416) rotate(-22) scale(1.45)"/>
+      <circle cx="535" cy="87" r="106" fill="url(#aura)"/>
+      <path d="M535 87H965V297H535Z" stroke="#78a69e" opacity=".38" stroke-dasharray="3 7" fill="none"/>
+      <g color="#9fc5c8" font-size="21" fill="#bcd4d6" text-anchor="middle">
+        <use xlink:href="#crystal" x="965" y="87"/><text x="965" y="50">Guardian</text>
+        <use xlink:href="#crystal" x="535" y="297"/><text x="535" y="351">Summoning</text>
+        <use xlink:href="#crystal" x="965" y="297"/><text x="965" y="351">Rage</text>
+      </g>
+      <g color="#ffd180">
+        <use xlink:href="#crystal" x="535" y="87"/>
+        <circle cx="535" cy="87" r="30" fill="none" stroke="#ffc775" stroke-dasharray="37 10" stroke-width="2"/>
+        <text x="535" y="44" font-size="23" text-anchor="middle" fill="#ffd180" font-weight="bold">Life</text>
+      </g>
+      <g fill="none" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="7 8">
+        <path d="M617 172Q608 126 571 106" stroke="#58e0bd"/>
+        <path d="M700 291Q632 273 620 237" stroke="#91bdff"/>
+        <path d="M791 183Q821 175 847 175" stroke="#ffc66d"/>
+      </g>
+      <path d="M566 102L575 118L583 104Z" fill="#58e0bd"/>
+      <path d="M618 231L616 249L630 243Z" fill="#91bdff"/>
+      <path d="M852 175L837 167V183Z" fill="#ffc66d"/>
+      <g transform="translate(618 200)" color="#58e0bd"><use xlink:href="#token"/><use xlink:href="#blade"/></g>
+      <g transform="translate(728 300)" color="#91bdff"><use xlink:href="#token"/><use xlink:href="#bow"/></g>
+      <g transform="translate(886 176)" color="#ffc66d"><use xlink:href="#token"/><use xlink:href="#shield"/></g>
+      <g transform="translate(751 188)">
+        <circle r="54" fill="#ff897a" fill-opacity=".06" stroke="#ff9077" stroke-opacity=".46" stroke-dasharray="2 6"/>
+        <circle r="34" fill="#38272c" stroke="#ff947f" stroke-width="2"/>
+        <path fill="#ff9981" d="M-24-19L-15-12L-7-10L0-17L7-10L15-12L24-19L19-3L13 3L10 14L0 22L-10 14L-13 3L-19-3ZM-12-4L-7 4L-2 5L-5 0ZM12-4L7 4L2 5L5 0Z" fill-rule="evenodd"/>
+        <text y="-69" font-size="23" font-weight="bold" text-anchor="middle" fill="#ffad96">Vorgath</text>
+      </g>
+    </g>
+    <path d="M436 25V365" stroke="#4d8588" stroke-opacity=".6"/>
+    <g transform="translate(38 0)">
+      <text y="50" fill="#78d5c3" font-family="monospace" font-size="18" letter-spacing="2">LEVEL 05  /  TACTICS</text>
+      <text y="110" font-size="53" font-weight="bold" letter-spacing="-1.5">Split attack</text>
+      <path d="M0 137H356" stroke="#34515b"/>
+      <g font-size="24" font-weight="bold">
+        <text x="61" y="180" fill="#ffc66d">Bastion</text>
+        <text x="61" y="254" fill="#58e0bd">Shade</text>
+        <text x="61" y="328" fill="#91bdff">Windrunner</text>
+      </g>
+      <g fill="#d4e3e3" font-size="21">
+        <text x="61" y="207">Draw Vorgath away</text>
+        <text x="61" y="281">Strike the Life crystal</text>
+        <text x="61" y="355">Cover Shade from range</text>
+      </g>
+      <use xlink:href="#shield" x="21" y="185" color="#ffc66d"/>
+      <use xlink:href="#blade" x="21" y="259" color="#58e0bd"/>
+      <use xlink:href="#bow" x="21" y="333" color="#91bdff"/>
+    </g>
+  </g>
+</svg>
