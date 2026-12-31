@@ -77,6 +77,28 @@ def chart(path, title, subtitle, items, metric, end, unit):
     (root / path).write_bytes(('\n'.join(svg) + '\n').encode())
 
 
+def paired_export():
+    """Keep all seeds, but leave the rate difference blank for incomplete pairs."""
+    rows = {(row['group'], int(row['seed'])): row for row in data}
+    start, end = protocol['final']
+    changes = []
+    with (root / 'pairs.csv').open('w', newline='') as target:
+        writer = csv.writer(target, lineterminator='\n')
+        writer.writerow(['seed', 'fresh_winner', 'trained_winner', 'fresh_connected',
+                         'fresh_attacks', 'trained_connected', 'trained_attacks', 'delta_pp'])
+        for seed in range(start, end + 1):
+            fresh, trained = rows['Fresh', seed], rows['Trained', seed]
+            delta = ''
+            if all(r['winner'] != 'Timeout' and int(r['attacks']) for r in (fresh, trained)):
+                a, b = (int(r['connected']) / int(r['attacks']) for r in (fresh, trained))
+                changes.append(100 * (b - a))
+                delta = f'{changes[-1]:.6f}'
+            writer.writerow([seed, fresh['winner'], trained['winner'], fresh['connected'],
+                             fresh['attacks'], trained['connected'], trained['attacks'], delta])
+    if changes:
+        print(f'{len(changes)} complete pairs, mean hit rate change {statistics.mean(changes):+.2f} pp')
+
+
 def paired_chart():
     """Align the two frozen D policies by seed, regardless of CSV row order."""
     start, end = protocol['final']
@@ -126,6 +148,7 @@ def paired_chart():
     (root / 'paired.svg').write_bytes(('\n'.join(svg) + '\n').encode())
 
 
+paired_export()
 paired_chart()
 chart('wins.svg', 'How often did Vorgath win?', '20 matched seeds per row   /   0 to 100%   /   timeouts remain in the denominator',
       output[-5:], 'win_pct', 100, '%')
