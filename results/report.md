@@ -26,6 +26,12 @@ Read each column vertically. At seed 14009 the hunters won against the fresh bos
 
 Vorgath gained three wins and lost six across the paired conditions. The one timeout became a hunter win. The matches can diverge after the first changed decision, so these pairs cannot tell us which individual skill caused a win.
 
+### Reproduce the paired hit rate
+
+Open [pairs.csv](pairs.csv) to compare both policies side by side. Each row uses one seed. The final column subtracts the fresh hit rate from the trained hit rate in percentage points. For seed 14001, the difference is 100 × (22/47 − 20/43), or +0.30 points.
+
+Seed 14017 timed out with empty memory. It stays in the outcome totals and has a blank difference. Averaging the 19 complete differences gives **−1.28 percentage points**. Each seed has equal weight here. Pooling the casts gives more weight to longer fights with more attacks.
+
 ## Protocol
 
 ```mermaid
