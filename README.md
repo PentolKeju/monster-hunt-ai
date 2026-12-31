@@ -31,7 +31,7 @@ I compared the same boss with empty memory and with experience from training rou
 
 One reason worth testing is the reward design. Vorgath earns points for landing an attack, even when defending a crystal might matter more to the outcome.
 
-[Study design and five-way comparison](results/report.md) · [180 match records](results/matches.csv) · [Validation notes](docs/testing.md)
+[Study design and five-way comparison](results/report.md) · [20 paired comparisons](results/pairs.csv) · [180 match records](results/matches.csv) · [Validation notes](docs/testing.md)
 
 ## Why Bastion got stuck
 
